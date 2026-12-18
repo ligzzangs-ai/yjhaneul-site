@@ -29,4 +29,22 @@
       <image:title>재활 운동실에서 스트레칭을 돕는 모습</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://yjhaneul.com/neck-disc.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-neck-1-thumb.png</image:loc>
+      <image:title>목디스크 — 책상 앞에서 뒷목을 만지고 있는 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-neck-2-anatomy.png</image:loc>
+      <image:title>경추 해부 일러스트 — 목뼈와 추간판, 신경근 구조</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-neck-3-care.png</image:loc>
+      <image:title>재활실에서 목 스트레칭을 돕는 모습과 모니터 작업 환경</image:title>
+    </image:image>
+  </url>
 </urlset>

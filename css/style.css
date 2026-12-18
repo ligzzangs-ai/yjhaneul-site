@@ -805,6 +805,37 @@ ol {
   color: #a9cbe3;
 }
 
+/* Column grid */
+.column-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 28px;
+  align-items: stretch;
+}
+
+.column-grid .column-card {
+  grid-template-columns: 1fr;
+  grid-template-rows: auto 1fr;
+}
+
+.column-grid .column-thumb {
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+}
+
+.column-grid .column-body {
+  padding: 30px 30px 30px;
+  justify-content: flex-start;
+}
+
+.column-grid .column-body h3 {
+  font-size: clamp(20px, 1.9vw, 24px);
+}
+
+.column-grid .column-body p {
+  font-size: 15px;
+}
+
 /* Column card */
 .column-card {
   display: grid;
@@ -1955,6 +1986,10 @@ ol {
 
   .nonsurgical {
     padding: 30px 22px;
+  }
+
+  .column-grid {
+    grid-template-columns: 1fr;
   }
 
   .column-card {
