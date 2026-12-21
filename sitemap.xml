@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -45,6 +45,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-neck-3-care.png</image:loc>
       <image:title>재활실에서 목 스트레칭을 돕는 모습과 모니터 작업 환경</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/lumbar-disc.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-lumbar-1-thumb.png</image:loc>
+      <image:title>허리디스크 — 책상 앞에서 허리를 잡고 있는 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-lumbar-2-anatomy.png</image:loc>
+      <image:title>요추 해부 일러스트 — 허리뼈와 추간판, 신경근 구조</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-lumbar-3-care.png</image:loc>
+      <image:title>재활실에서 무릎을 가슴으로 당기는 허리 스트레칭을 돕는 모습</image:title>
     </image:image>
   </url>
 </urlset>
