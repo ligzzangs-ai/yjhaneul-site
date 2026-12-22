@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -63,6 +63,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-lumbar-3-care.png</image:loc>
       <image:title>재활실에서 무릎을 가슴으로 당기는 허리 스트레칭을 돕는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/frozen-shoulder.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-1-thumb.png</image:loc>
+      <image:title>오십견 — 집에서 한 손으로 어깨를 감싸 쥐며 불편해하는 중년 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-2-anatomy.png</image:loc>
+      <image:title>어깨 관절 해부 일러스트 — 관절낭 염증과 유착</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-3-care.png</image:loc>
+      <image:title>재활실에서 물리치료사와 막대를 이용한 어깨 스트레칭을 돕는 모습</image:title>
     </image:image>
   </url>
 </urlset>
