@@ -1,5 +1,5 @@
-# 영종도하늘정형외과 (하늘정형외과의원) robots.txt
-# 검색엔진 및 AI 검색(GPTBot, OAI-SearchBot, Google-Extended, Gemini 등) 크롤링 허용
+# robots.txt for yjhaneul.com (Yeongjongdo Haneul Orthopedic Clinic)
+# Search engines and AI search crawlers are allowed to crawl this site.
 
 User-agent: *
 Allow: /
