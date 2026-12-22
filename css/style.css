@@ -2405,6 +2405,17 @@ ol {
     gap: 16px;
   }
 
+  .disease-filter {
+    gap: 6px;
+    margin-bottom: 24px;
+  }
+
+  .filter-btn {
+    min-height: 42px;
+    padding: 8px 16px;
+    font-size: 14.5px;
+  }
+
   .disease-card {
     flex-direction: row;
   }
