@@ -20,8 +20,8 @@
   <meta property="og:image:height" content="1152">
   <meta property="og:image:alt" content="책상 앞에서 한 손으로 뒷목을 만지고 있는 남성 — 영종도하늘정형외과 목디스크 칼럼">
   <meta property="article:published_time" content="2026-12-18">
-  <meta property="article:modified_time" content="2026-12-18">
-  <meta property="article:section" content="건강칼럼">
+  <meta property="article:modified_time" content="2026-12-22">
+  <meta property="article:section" content="질환정보">
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image">
@@ -29,7 +29,7 @@
   <meta name="twitter:description" content="영종도 정형외과 건강칼럼. 목디스크의 대표 증상 3가지와 원인 4가지, 정밀 진단, 비수술·수술 치료, 생활 습관 Q&A를 정리했습니다.">
   <meta name="twitter:image" content="https://yjhaneul.com/images/blog-neck-1-thumb.png">
 
-  <meta name="theme-color" content="#0b2239">
+  <meta name="theme-color" content="#0f2b46">
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -73,7 +73,7 @@
           { "@type": "MedicalCondition", "name": "경추신경근병증" },
           { "@type": "MedicalCondition", "name": "경추 척수증" }
         ],
-        "lastReviewed": "2026-12-18",
+        "lastReviewed": "2026-12-22",
         "reviewedBy": { "@id": "https://yjhaneul.com/#clinic" }
       },
       {
@@ -87,9 +87,9 @@
           "https://yjhaneul.com/images/blog-neck-3-care.png"
         ],
         "datePublished": "2026-12-18",
-        "dateModified": "2026-12-18",
+        "dateModified": "2026-12-22",
         "inLanguage": "ko-KR",
-        "articleSection": "건강칼럼",
+        "articleSection": "질환정보",
         "keywords": [
           "영종도 정형외과",
           "영종도하늘정형외과",
@@ -152,13 +152,13 @@
           {
             "@type": "ListItem",
             "position": 2,
-            "name": "건강칼럼",
-            "item": "https://yjhaneul.com/#column"
+            "name": "질환정보",
+            "item": "https://yjhaneul.com/#diseases"
           },
           {
             "@type": "ListItem",
             "position": 3,
-            "name": "목디스크 증상, 원인, 치료 방법 총정리",
+            "name": "목디스크",
             "item": "https://yjhaneul.com/neck-disc.html"
           }
         ]
@@ -172,7 +172,7 @@
 
   <div class="progress-bar" aria-hidden="true"></div>
 
-  <div class="topbar">
+    <div class="topbar">
     <div class="container topbar-inner">
       <span class="topbar-hours">평일 <strong>09:00–20:00</strong> · 토요일 <strong>09:00–15:00</strong> · 일요일·공휴일 <strong>09:00–13:00</strong></span>
       <span>대표전화 <a href="tel:032-747-1321">032-747-1321</a></span>
@@ -181,15 +181,39 @@
 
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="영종도하늘정형외과 홈">
+      <a class="brand" href="index.html" aria-label="영종도하늘정형외과 질환정보센터 홈">
         <img class="brand-logo" src="images/clinic-logo.png" alt="하늘정형외과의원 · 영종도하늘정형외과" width="1078" height="317">
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-section">질환정보센터</span>
       </a>
 
       <nav class="main-nav" id="main-nav" aria-label="주 메뉴">
         <ul>
-          <li><a href="index.html#clinics">진료안내</a></li>
-          <li><a href="index.html#column">건강칼럼</a></li>
-          <li><a href="index.html#location">오시는 길</a></li>
+          <li class="has-dropdown">
+            <a href="index.html#diseases" aria-haspopup="true">
+              질환정보
+              <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </a>
+            <div class="nav-dropdown">
+              <div class="nav-dropdown-group">
+                <span class="nav-dropdown-title">목·척추</span>
+                <a href="lumbar-disc.html">허리디스크</a>
+                <a href="neck-disc.html">목디스크</a>
+              </div>
+              <div class="nav-dropdown-group">
+                <span class="nav-dropdown-title">어깨</span>
+                <a href="frozen-shoulder.html">오십견</a>
+              </div>
+              <div class="nav-dropdown-group">
+                <span class="nav-dropdown-title">무릎</span>
+                <a href="running-knee-pain.html">러닝 후 무릎 통증</a>
+              </div>
+            </div>
+          </li>
+          <li><a href="index.html#clinic-info">진료·오시는 길</a></li>
+          <li><a href="http://www.skycityos.com" target="_blank" rel="noopener noreferrer">공식 홈페이지
+            <svg class="ext" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg>
+          </a></li>
         </ul>
       </nav>
 
@@ -206,43 +230,143 @@
   </header>
 
   <main id="main">
-    <div class="article-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="현재 위치">
-          <ol>
-            <li><a href="index.html">홈</a></li>
-            <li><a href="index.html#column">건강칼럼</a></li>
-            <li><span aria-current="page">목디스크 증상, 원인, 치료 방법 총정리</span></li>
-          </ol>
-        </nav>
-
-        <header class="article-head">
-          <span class="badge">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-            건강칼럼 · 정형외과
-          </span>
-          <h1>영종도 정형외과 목디스크 증상, 원인, 치료 방법 총정리</h1>
-          <div class="article-meta">
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-              영종도하늘정형외과 (하늘정형외과의원)
-            </span>
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
-              <time datetime="2026-12-18">2026. 12. 18.</time>
-            </span>
-            <span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
-              읽는 시간 약 6분
-            </span>
+    <div class="dic-shell">
+      <div class="container dic-layout">
+        <aside class="dic-sidebar" aria-label="질환정보 메뉴">
+          <div class="dic-sidebar-head">
+            <span class="dic-sidebar-title">질환정보</span>
           </div>
-        </header>
-      </div>
-    </div>
+          <nav class="dic-nav" aria-label="부위별 질환 목록">
+        <div class="dic-group is-open">
+          <button class="dic-group-toggle" type="button" aria-expanded="true" aria-controls="dic-list-spine">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M9 6h6M9 10h6M9 14h6M9 18h6"/></svg></span>
+            <span>목·척추</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="dic-list-spine">
+            <li><a href="lumbar-disc.html">허리디스크</a></li>
+            <li><a href="neck-disc.html" class="is-current" aria-current="page">목디스크</a></li>
+          </ul>
+        </div>
+        <div class="dic-group">
+          <button class="dic-group-toggle" type="button" aria-expanded="false" aria-controls="dic-list-shoulder">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c0-5 3.5-9 8-9s8 4 8 9"/><path d="M8 17v3M16 17v3"/><circle cx="12" cy="11" r="1.6"/></svg></span>
+            <span>어깨</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="dic-list-shoulder">
+            <li><a href="frozen-shoulder.html">오십견</a></li>
+          </ul>
+        </div>
+        <div class="dic-group">
+          <button class="dic-group-toggle" type="button" aria-expanded="false" aria-controls="dic-list-knee">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="M12 10v4"/></svg></span>
+            <span>무릎</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="dic-list-knee">
+            <li><a href="running-knee-pain.html">러닝 후 무릎 통증</a></li>
+          </ul>
+        </div>
+          </nav>
+          <div class="dic-sidebar-foot">
+            <a class="dic-side-cta" href="tel:032-747-1321">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              전화 상담 032-747-1321
+            </a>
+          </div>
+        </aside>
+        <div class="dic-main">
+          <div class="dic-mobile-nav">
+            <button class="dic-mobile-toggle" type="button" aria-expanded="false" aria-controls="dic-mobile-panel">
+              <span class="dic-mobile-label">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+                질환 목록
+              </span>
+              <span class="dic-mobile-current">현재: 목디스크</span>
+              <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="dic-mobile-panel" id="dic-mobile-panel">
+              <nav class="dic-nav" aria-label="부위별 질환 목록">
+        <div class="dic-group is-open">
+          <button class="dic-group-toggle" type="button" aria-expanded="true" aria-controls="m-dic-list-spine">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M9 6h6M9 10h6M9 14h6M9 18h6"/></svg></span>
+            <span>목·척추</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="m-dic-list-spine">
+            <li><a href="lumbar-disc.html">허리디스크</a></li>
+            <li><a href="neck-disc.html" class="is-current" aria-current="page">목디스크</a></li>
+          </ul>
+        </div>
+        <div class="dic-group">
+          <button class="dic-group-toggle" type="button" aria-expanded="false" aria-controls="m-dic-list-shoulder">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17c0-5 3.5-9 8-9s8 4 8 9"/><path d="M8 17v3M16 17v3"/><circle cx="12" cy="11" r="1.6"/></svg></span>
+            <span>어깨</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="m-dic-list-shoulder">
+            <li><a href="frozen-shoulder.html">오십견</a></li>
+          </ul>
+        </div>
+        <div class="dic-group">
+          <button class="dic-group-toggle" type="button" aria-expanded="false" aria-controls="m-dic-list-knee">
+            <span class="dic-group-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="7" r="3"/><circle cx="12" cy="17" r="3"/><path d="M12 10v4"/></svg></span>
+            <span>무릎</span>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul class="dic-group-list" id="m-dic-list-knee">
+            <li><a href="running-knee-pain.html">러닝 후 무릎 통증</a></li>
+          </ul>
+        </div>
+              </nav>
+            </div>
+          </div>
+          <section class="dic-hero">
+            <nav class="breadcrumb" aria-label="현재 위치">
+              <ol>
+                <li><a href="index.html">홈</a></li>
+                <li><a href="index.html#diseases">질환정보</a></li>
+                <li><span aria-current="page">목디스크</span></li>
+              </ol>
+            </nav>
 
-    <div class="container article-layout">
-      <article class="article-body">
-        <p class="lead">스마트폰을 오래 보거나 모니터 앞에 앉아 있는 날이 이어지면 뒷목이 뻐근하고, 어깨나 팔까지 저릿한 느낌이 들지 않으신가요?</p>
+            <div class="dic-hero-grid">
+              <div class="dic-hero-text">
+                <span class="eyebrow">질환정보 · 영종도하늘정형외과</span>
+                <h1>목디스크</h1>
+                <p class="dic-hero-sub">목디스크의 원인과 주요 증상, 진단·검사 및 비수술·수술 치료와 생활 관리를 알기 쉽게 안내합니다.</p>
+                <div class="article-meta">
+                  <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+                    영종도하늘정형외과 (하늘정형외과의원)
+                  </span>
+                  <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+                    <time datetime="2026-12-18">2026. 12. 18.</time>
+                  </span>
+                  <span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15.5 14"/></svg>
+                    읽는 시간 약 6분
+                  </span>
+                </div>
+              </div>
+              <figure class="dic-hero-figure">
+                <img src="images/blog-neck-2-anatomy.png" alt="목뼈와 추간판, 신경근 주변을 강조한 경추 해부 일러스트" width="864" height="1152" fetchpriority="high">
+              </figure>
+            </div>
+          </section>
+          <nav class="dic-tabs" aria-label="본문 섹션 이동">
+            <a href="#understand" class="is-active" aria-current="true">질환 이해</a>
+            <a href="#symptoms">주요 증상</a>
+            <a href="#diagnosis">진단·검사</a>
+            <a href="#treatment">치료 방법</a>
+            <a href="#lifestyle">생활 관리</a>
+            <a href="#faq">자주 묻는 질문</a>
+          </nav>
+          <article class="article-body dic-article">
+      <section id="understand" class="dic-section">
+<p class="lead">스마트폰을 오래 보거나 모니터 앞에 앉아 있는 날이 이어지면 뒷목이 뻐근하고, 어깨나 팔까지 저릿한 느낌이 들지 않으신가요?</p>
 
         <p>처음에는 단순한 근육 뭉침이라고 생각하고 넘기기 쉽지만, 이러한 증상이 반복되거나 팔과 손으로 저림이 번진다면 목디스크(경추 추간판 탈출증)를 한 번쯤 확인해 볼 필요가 있습니다.</p>
 
@@ -263,7 +387,27 @@
           <figcaption>오래 앉아 있는 뒤 뒷목이 뻐근하다면 자세와 함께 목디스크 여부를 확인해 볼 필요가 있습니다.</figcaption>
         </figure>
 
-        <h2 id="symptoms">목디스크의 대표 증상 3가지</h2>
+        
+
+<h2 id="causes">목디스크의 대표 원인 4가지</h2>
+
+        <p>목디스크는 한 가지 원인보다는 평소 자세와 목을 사용하는 방식이 오래 누적되면서 생기는 경우가 많습니다.</p>
+
+        <h3><span class="num">1</span>장시간 구부정한 자세(거북목)</h3>
+        <p>모니터를 내려다보거나 스마트폰을 오래 보면 고개가 앞으로 빠지고, 목뼈가 원래의 C자 곡선보다 일자에 가깝게 변할 수 있습니다. 이 자세가 반복되면 목 뒤쪽 근육과 인대, 추간판에 부담이 누적됩니다.</p>
+
+        <h3><span class="num">2</span>반복적인 목 사용과 갑작스러운 충격</h3>
+        <p>운전 중 잦은 고개 돌림, 무거운 물건 들기, 갑작스러운 교통사고(편타 손상)나 운동 중 무리한 동작은 디스크에 순간적인 부담을 줄 수 있습니다. 평소 목 주변 근육이 긴장된 상태라면 작은 충격에도 증상이 나타나기 쉽습니다.</p>
+
+        <h3><span class="num">3</span>추간판의 자연스러운 퇴행</h3>
+        <p>나이가 들면서 추간판의 수분이 줄고 탄력이 떨어지면 작은 자극에도 디스크가 뒤로 밀려나기 쉬워집니다. 젊은 층도 자세와 생활 습관에 따라 증상이 나타날 수 있습니다.</p>
+
+        <h3><span class="num">4</span>목·어깨 주변 근력 저하와 근육 긴장</h3>
+        <p>목을 안정적으로 지지해 주는 심부 근육이 약해지고, 승모근과 목 주변 근육이 오래 긴장된 상태가 이어지면 경추에 가해지는 부담이 커질 수 있습니다. 운동 부족과 스트레스로 어깨가 굳어 있는 경우에도 목 통증이 함께 나타나기 쉽습니다.</p>
+</section>
+
+<section id="symptoms" class="dic-section">
+<h2>목디스크의 대표 증상 3가지</h2>
 
         <p>목디스크는 목뼈 사이에서 쿠션 역할을 하는 추간판(디스크)이 뒤로 밀려나 주변 신경을 자극하거나 압박하면서 증상이 나타납니다. 목 자체의 통증보다 어깨나 팔, 손의 불편함으로 먼저 느껴지는 경우도 많습니다.</p>
 
@@ -281,30 +425,18 @@
         <h3><span class="num">3</span>근력 약화·감각 이상, 척수증 적신호</h3>
         <p>신경 압박이 오래 이어지면 팔이나 손의 힘이 빠지고, 물건을 자주 떨어뜨리거나 단추 잠그기·젓가락질 같은 세밀한 동작이 어려워질 수 있습니다. 손끝 감각이 둔해지는 것도 함께 나타날 수 있습니다.</p>
         <p>드물게 디스크가 척수까지 압박하면 경추 척수증으로 진행할 수 있습니다. 양손이 함께 저리거나 걷기가 어색하고 균형이 흔들리는 느낌, 대소변 조절 이상이 나타난다면 신경학적 평가가 필요하므로 서둘러 진료를 받아 보시는 것이 좋습니다.</p>
+</section>
 
-        <h2 id="causes">목디스크의 대표 원인 4가지</h2>
-
-        <p>목디스크는 한 가지 원인보다는 평소 자세와 목을 사용하는 방식이 오래 누적되면서 생기는 경우가 많습니다.</p>
-
-        <h3><span class="num">1</span>장시간 구부정한 자세(거북목)</h3>
-        <p>모니터를 내려다보거나 스마트폰을 오래 보면 고개가 앞으로 빠지고, 목뼈가 원래의 C자 곡선보다 일자에 가깝게 변할 수 있습니다. 이 자세가 반복되면 목 뒤쪽 근육과 인대, 추간판에 부담이 누적됩니다.</p>
-
-        <h3><span class="num">2</span>반복적인 목 사용과 갑작스러운 충격</h3>
-        <p>운전 중 잦은 고개 돌림, 무거운 물건 들기, 갑작스러운 교통사고(편타 손상)나 운동 중 무리한 동작은 디스크에 순간적인 부담을 줄 수 있습니다. 평소 목 주변 근육이 긴장된 상태라면 작은 충격에도 증상이 나타나기 쉽습니다.</p>
-
-        <h3><span class="num">3</span>추간판의 자연스러운 퇴행</h3>
-        <p>나이가 들면서 추간판의 수분이 줄고 탄력이 떨어지면 작은 자극에도 디스크가 뒤로 밀려나기 쉬워집니다. 젊은 층도 자세와 생활 습관에 따라 증상이 나타날 수 있습니다.</p>
-
-        <h3><span class="num">4</span>목·어깨 주변 근력 저하와 근육 긴장</h3>
-        <p>목을 안정적으로 지지해 주는 심부 근육이 약해지고, 승모근과 목 주변 근육이 오래 긴장된 상태가 이어지면 경추에 가해지는 부담이 커질 수 있습니다. 운동 부족과 스트레스로 어깨가 굳어 있는 경우에도 목 통증이 함께 나타나기 쉽습니다.</p>
-
-        <h2 id="diagnosis">비수술 치료와 정밀 진단은 어떻게 진행될까요?</h2>
-
-        <p>목디스크는 대부분의 경우 자세 교정과 비수술 치료를 통해 호전을 기대할 수 있습니다. 영종도 정형외과에서는 먼저 다음과 같은 과정으로 원인을 확인합니다.</p>
+<section id="diagnosis" class="dic-section">
+<h2>목디스크 진단·검사는 어떻게 진행될까요?</h2>
+<p>목디스크는 대부분의 경우 자세 교정과 비수술 치료를 통해 호전을 기대할 수 있습니다. 영종도 정형외과에서는 먼저 다음과 같은 과정으로 원인을 확인합니다.</p>
 
         <p>어떤 자세와 동작에서 통증과 저림이 심해지는지 문진하고, 목의 운동 범위와 근력, 감각, 반사 등을 신체검사로 확인합니다. 필요에 따라 X-ray 검사로 목뼈의 정렬(거북목 여부)과 추간판 간격, 골극 등을 살펴보고, 증상이 팔로 이어지거나 오래 지속될 때는 MRI 검사로 디스크 탈출 정도와 신경·척수 압박 여부를 더 자세히 확인할 수 있습니다.</p>
+</section>
 
-        <p>검사 결과와 통증 정도를 종합해 다음과 같은 비수술 치료를 진행할 수 있습니다.</p>
+<section id="treatment" class="dic-section">
+<h2>치료 방법 — 비수술 치료와 수술적 치료</h2>
+<p>검사 결과와 통증 정도를 종합해 다음과 같은 비수술 치료를 진행할 수 있습니다.</p>
 
         <div class="table-wrap">
           <table>
@@ -338,7 +470,7 @@
 
         <p>증상이 가라앉으면 목과 어깨 주변 근력을 키우고 자세를 교정하는 운동치료를 이어가는 것이 재발을 줄이는 데 도움이 됩니다.</p>
 
-        <h2 id="surgery">수술 치료가 고려되는 경우와 방법</h2>
+<h2>수술 치료가 고려되는 경우와 방법</h2>
 
         <p>대부분의 목디스크는 비수술 치료로 호전을 기대할 수 있지만, 일정 기간(보통 6~12주 이상) 보존적 치료를 이어가도 통증과 저림이 나아지지 않거나, 팔의 마비·근력 저하가 진행되고, 척수증 소견이 보이거나, 큰 디스크 탈출로 신경 압박이 심한 경우에는 수술적 치료를 신중하게 고려할 수 있습니다. 증상의 기간과 정도, 영상 검사 소견, 연령과 활동 수준, 전신 상태를 종합적으로 판단합니다.</p>
 
@@ -371,17 +503,26 @@
         </div>
 
         <p>수술은 보존적 치료 경과와 환자의 신체 상태를 함께 살펴 신중하게 결정하는 것이 바람직하며, 수술 후에도 자세 관리와 재활 운동이 필요합니다.</p>
+</section>
 
-        <h2 id="qna">목 건강을 지키는 생활 습관 Q&amp;A</h2>
-
-        <figure>
+<section id="lifestyle" class="dic-section">
+<h2>목 건강을 지키는 생활 관리</h2>
+<figure>
           <img src="images/blog-neck-3-care.png" alt="밝은 재활실에서 치료사가 앉아 있는 여성의 목 스트레칭을 돕고 있는 모습" width="1344" height="756" loading="lazy">
           <figcaption>모니터를 눈높이에 맞추고, 통증이 없는 범위에서 부드럽게 목 스트레칭을 해 주는 것이 좋습니다.</figcaption>
         </figure>
+<p>평소 작업 환경과 베개, 스트레칭 습관을 조금만 바꿔도 목에 가해지는 부담을 줄일 수 있습니다.</p>
+<ul class="checklist">
+  <li>모니터 화면 상단을 눈높이와 같거나 약간 아래에 맞추고, 노트북은 받침대와 외부 키보드를 함께 활용하기</li>
+  <li>천장을 보고 누웠을 때 목의 자연스러운 굴곡을 받쳐 주는 베개(높이 6~10cm 안팎)를 사용하고, 엎드려 자는 자세는 피하기</li>
+  <li>턱을 부드럽게 뒤로 당기는 턱 당김 운동을 5~10초씩 여러 번, 목을 좌우로 천천히 늘여 주는 스트레칭을 통증이 없는 범위에서 하기</li>
+  <li>목을 세게 돌리는 동작은 피하고, 팔 저림이나 어지럼증이 생기면 바로 멈추고 상담하기</li>
+</ul>
+</section>
 
-        <p>평소 작업 환경과 베개, 스트레칭 습관을 조금만 바꿔도 목에 가해지는 부담을 줄일 수 있습니다.</p>
-
-        <div class="qa-list">
+<section id="faq" class="dic-section">
+<h2>목 건강을 지키는 생활 습관 Q&amp;A</h2>
+<div class="qa-list">
           <section class="qa-item">
             <h3><span class="q" aria-hidden="true">Q</span>모니터 높이는 어느 정도가 좋을까요?</h3>
             <p class="answer"><span class="a" aria-hidden="true">A</span>모니터 화면 상단이 눈높이와 같거나 약간 아래에 오도록 맞추고, 화면과 눈의 거리는 50~70cm 정도가 좋습니다. 노트북만 사용한다면 받침대로 화면을 올리고 외부 키보드를 함께 쓰는 것을 권합니다. 앉을 때는 엉덩이를 의자 깊숙이 붙이고 등받이에 기대어 턱을 살짝 당긴 자세를 유지해 주세요.</p>
@@ -397,8 +538,9 @@
             <p class="answer"><span class="a" aria-hidden="true">A</span>턱을 부드럽게 뒤로 당겨 목을 길게 펴 주는 턱 당김 운동을 5~10초씩 여러 번 하는 것이 도움이 될 수 있습니다. 목을 좌우로 천천히 기울여 10~15초 늘여 주거나, 어깨를 으쓱 올렸다가 내리며 힘을 빼는 동작도 좋습니다. 통증이 심해지는 동작이나 목을 세게 돌리는 동작은 피하고, 통증이 없는 범위에서 부드럽게 진행하는 것을 권합니다. 팔 저림이나 어지럼증이 생기면 바로 멈추고 상담해 보시는 것이 좋습니다.</p>
           </section>
         </div>
+</section>
 
-        <p>목디스크는 잘못된 자세가 오래 누적되어 생기는 경우가 많아, 평소 습관을 조금씩 바꾸는 것만으로도 증상 완화에 도움이 될 수 있습니다. 통증과 저림이 2주 이상 이어지거나 일상생활에 불편을 줄 정도라면 가볍게 넘기지 마시고, 영종도 정형외과 전문의와 상담해 자신의 상태에 맞는 치료 계획을 세워 보시길 권합니다.</p>
+<p>목디스크는 잘못된 자세가 오래 누적되어 생기는 경우가 많아, 평소 습관을 조금씩 바꾸는 것만으로도 증상 완화에 도움이 될 수 있습니다. 통증과 저림이 2주 이상 이어지거나 일상생활에 불편을 줄 정도라면 가볍게 넘기지 마시고, 영종도 정형외과 전문의와 상담해 자신의 상태에 맞는 치료 계획을 세워 보시길 권합니다.</p>
 
         <p><strong>하늘정형외과의원</strong><br>인천광역시 영종구 하늘중앙로 193 조양타워 6층, 7층</p>
 
@@ -445,20 +587,8 @@
           </a>
         </div>
       </article>
-
-      <aside class="article-aside" aria-label="목차">
-        <nav class="toc">
-          <strong>목차</strong>
-          <ul>
-            <li><a href="#symptoms">목디스크 대표 증상 3가지</a></li>
-            <li><a href="#causes">대표 원인 4가지</a></li>
-            <li><a href="#diagnosis">비수술 치료와 정밀 진단</a></li>
-            <li><a href="#surgery">수술 치료가 고려되는 경우</a></li>
-            <li><a href="#qna">목 건강을 지키는 생활 습관 Q&amp;A</a></li>
-          </ul>
-          <a class="toc-cta" href="tel:032-747-1321">전화 상담 032-747-1321</a>
-        </nav>
-      </aside>
+        </div>
+      </div>
     </div>
   </main>
 
@@ -476,13 +606,13 @@
         <div>
           <h3>바로가기</h3>
           <ul class="footer-links">
+            <li><a href="index.html#diseases">질환정보</a></li>
+            <li><a href="running-knee-pain.html">러닝 후 무릎 통증</a></li>
+            <li><a href="neck-disc.html">목디스크</a></li>
+            <li><a href="lumbar-disc.html">허리디스크</a></li>
+            <li><a href="frozen-shoulder.html">오십견</a></li>
             <li><a href="index.html#clinics">진료안내</a></li>
-            <li><a href="index.html#column">건강칼럼</a></li>
-            <li><a href="running-knee-pain.html">러닝 후 무릎 통증 칼럼</a></li>
-            <li><a href="neck-disc.html">목디스크 칼럼</a></li>
-            <li><a href="lumbar-disc.html">허리디스크 칼럼</a></li>
-            <li><a href="frozen-shoulder.html">오십견 칼럼</a></li>
-            <li><a href="index.html#location">오시는 길</a></li>
+            <li><a href="index.html#clinic-info">진료·오시는 길</a></li>
             <li><a href="http://www.skycityos.com" target="_blank" rel="noopener noreferrer">공식 홈페이지 (skycityos.com)</a></li>
           </ul>
         </div>

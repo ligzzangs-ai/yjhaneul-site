@@ -1,4 +1,4 @@
-/* 영종도하늘정형외과 — 공통 스크립트 */
+/* 영종도하늘정형외과 · 질환정보센터 — 공통 스크립트 */
 (function () {
   "use strict";
 
@@ -17,6 +17,15 @@
         nav.classList.remove("is-open");
         toggle.setAttribute("aria-expanded", "false");
         toggle.setAttribute("aria-label", "메뉴 열기");
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && nav.classList.contains("is-open")) {
+        nav.classList.remove("is-open");
+        toggle.setAttribute("aria-expanded", "false");
+        toggle.setAttribute("aria-label", "메뉴 열기");
+        toggle.focus();
       }
     });
   }
@@ -83,37 +92,105 @@
     window.addEventListener("resize", onScrollProgress);
   }
 
-  // 목차 활성화 표시
-  var tocLinks = Array.prototype.slice.call(
-    document.querySelectorAll(".toc a[href^='#']")
+  // 질환정보 사이드바 / 모바일 목록 아코디언
+  document.querySelectorAll(".dic-group-toggle").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      var group = btn.closest(".dic-group");
+      if (!group) return;
+      var open = group.classList.toggle("is-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+
+  // 모바일 질환 목록 접이식 토글
+  var mobileNavToggle = document.querySelector(".dic-mobile-toggle");
+  var mobileNavPanel = document.querySelector(".dic-mobile-panel");
+  if (mobileNavToggle && mobileNavPanel) {
+    mobileNavToggle.addEventListener("click", function () {
+      var open = mobileNavPanel.classList.toggle("is-open");
+      mobileNavToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  }
+
+  // 본문 섹션 이동 Pill 탭 — 스크롤 위치에 따른 active 표시
+  var tabLinks = Array.prototype.slice.call(
+    document.querySelectorAll(".dic-tabs a[href^='#']")
   );
-  if (tocLinks.length && "IntersectionObserver" in window) {
-    var targets = tocLinks
+  if (tabLinks.length) {
+    var tabsBar = document.querySelector(".dic-tabs");
+    var tabTargets = tabLinks
       .map(function (link) {
         var el = document.getElementById(link.getAttribute("href").slice(1));
         return el ? { link: link, el: el } : null;
       })
       .filter(Boolean);
 
-    var tocObserver = new IntersectionObserver(
-      function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            tocLinks.forEach(function (l) {
-              l.classList.remove("is-active");
-            });
-            var match = targets.filter(function (t) {
-              return t.el === entry.target;
-            })[0];
-            if (match) match.link.classList.add("is-active");
+    var setActiveTab = function (id) {
+      tabLinks.forEach(function (l) {
+        var on = l.getAttribute("href") === "#" + id;
+        l.classList.toggle("is-active", on);
+        if (on) {
+          l.setAttribute("aria-current", "true");
+        } else {
+          l.removeAttribute("aria-current");
+        }
+      });
+    };
+
+    var onScrollTabs = function () {
+      if (!tabTargets.length) return;
+      var headerH = header ? header.offsetHeight : 0;
+      var tabsH = tabsBar ? tabsBar.offsetHeight : 0;
+      var line = window.scrollY + headerH + tabsH + 48;
+      var current = tabTargets[0];
+      tabTargets.forEach(function (t) {
+        var top = t.el.getBoundingClientRect().top + window.scrollY;
+        if (top <= line) current = t;
+      });
+      var doc = document.documentElement;
+      if (window.innerHeight + window.scrollY >= doc.scrollHeight - 4) {
+        current = tabTargets[tabTargets.length - 1];
+      }
+      setActiveTab(current.el.id);
+    };
+
+    tabLinks.forEach(function (link) {
+      link.addEventListener("click", function () {
+        setActiveTab(link.getAttribute("href").slice(1));
+      });
+    });
+
+    onScrollTabs();
+    window.addEventListener("scroll", onScrollTabs, { passive: true });
+    window.addEventListener("resize", onScrollTabs);
+  }
+
+  // 메인 질환정보 부위별 필터
+  var filterBtns = Array.prototype.slice.call(
+    document.querySelectorAll(".filter-btn[data-filter]")
+  );
+  var diseaseCards = Array.prototype.slice.call(
+    document.querySelectorAll(".disease-card[data-category]")
+  );
+  if (filterBtns.length && diseaseCards.length) {
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var filter = btn.getAttribute("data-filter");
+        filterBtns.forEach(function (b) {
+          var on = b === btn;
+          b.classList.toggle("is-active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+        diseaseCards.forEach(function (card) {
+          var show =
+            filter === "all" || card.getAttribute("data-category") === filter;
+          if (show) {
+            card.removeAttribute("hidden");
+          } else {
+            card.setAttribute("hidden", "");
           }
         });
-      },
-      { rootMargin: "-20% 0px -65% 0px", threshold: 0 }
-    );
-
-    targets.forEach(function (t) {
-      tocObserver.observe(t.el);
+      });
     });
   }
 })();
