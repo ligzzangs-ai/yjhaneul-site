@@ -25,6 +25,8 @@
   --bg-soft: #f6f9fc;
   --danger: #c0392b;
   --danger-bg: #fdf3f1;
+  --naver-green: #03c75a;
+  --naver-green-dark: #02b350;
   --radius-sm: 12px;
   --radius: 18px;
   --radius-lg: 24px;
@@ -181,6 +183,19 @@ ol {
   background: var(--navy-800);
   color: #fff;
   transform: translateY(-2px);
+}
+
+.btn-naver {
+  background: var(--naver-green);
+  color: #fff;
+  box-shadow: 0 12px 26px rgba(3, 199, 90, 0.24);
+}
+
+.btn-naver:hover {
+  background: var(--naver-green-dark);
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(3, 199, 90, 0.32);
 }
 
 .btn-outline {
@@ -2631,6 +2646,104 @@ ol {
 
   body {
     font-size: 12pt;
+  }
+}
+
+/* ---------- Mobile sticky CTA bar ---------- */
+.mobile-sticky-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  body {
+    padding-bottom: calc(72px + env(safe-area-inset-bottom));
+  }
+
+  .mobile-sticky-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 140;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 8px 12px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255, 255, 255, 0.97);
+    border-top: 1px solid var(--line);
+    box-shadow: 0 -8px 24px rgba(15, 43, 70, 0.14);
+    -webkit-backdrop-filter: saturate(1.2) blur(10px);
+    backdrop-filter: saturate(1.2) blur(10px);
+  }
+
+  .sticky-bar-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 54px;
+    padding: 6px 4px;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: transform 0.15s ease, background 0.15s ease, box-shadow 0.15s ease;
+  }
+
+  .sticky-bar-btn svg {
+    width: 20px;
+    height: 20px;
+    flex: none;
+  }
+
+  .sticky-bar-btn:active {
+    transform: scale(0.97);
+  }
+
+  .sticky-call {
+    background: var(--navy-900);
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(15, 43, 70, 0.2);
+  }
+
+  .sticky-call:hover,
+  .sticky-call:focus-visible {
+    color: #fff;
+  }
+
+  .sticky-booking {
+    background: var(--naver-green);
+    color: #fff;
+    box-shadow: 0 6px 14px rgba(3, 199, 90, 0.22);
+  }
+
+  .sticky-booking:hover,
+  .sticky-booking:focus-visible {
+    color: #fff;
+  }
+
+  .sticky-route {
+    background: var(--blue-50);
+    border-color: var(--blue-200);
+    color: var(--navy-900);
+  }
+
+  .sticky-route:hover,
+  .sticky-route:focus-visible {
+    color: var(--navy-900);
+    background: var(--blue-100);
+  }
+}
+
+@media print {
+  .mobile-sticky-bar {
+    display: none !important;
   }
 }
 
