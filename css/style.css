@@ -2173,6 +2173,22 @@ ol {
   color: #7793ab;
 }
 
+/* Area guide pages: keep the whole branded hero card visible on desktop and mobile */
+.dic-hero-figure.area-hero-figure {
+  background: linear-gradient(115deg, #0b2238 0%, #1b5fa8 100%);
+}
+
+.dic-hero-figure.area-hero-figure picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.dic-hero-figure.area-hero-figure img {
+  object-fit: contain;
+  object-position: center;
+}
+
 /* Footer: area pages link row */
 .footer-regions {
   display: flex;
