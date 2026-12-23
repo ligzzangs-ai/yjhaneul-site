@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -81,6 +81,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-shoulder-3-care.png</image:loc>
       <image:title>재활실에서 물리치료사와 막대를 이용한 어깨 스트레칭을 돕는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/rotator-cuff-tear.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-rotator-1-thumb.png</image:loc>
+      <image:title>회전근개파열 — 팔을 들어 올리며 어깨 통증을 호소하는 중년 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-rotator-2-anatomy.png</image:loc>
+      <image:title>어깨 회전근개 해부 일러스트 — 힘줄 파열 부위</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-rotator-3-care.png</image:loc>
+      <image:title>재활실에서 물리치료사와 부드러운 어깨 운동을 하는 모습</image:title>
     </image:image>
   </url>
 </urlset>
