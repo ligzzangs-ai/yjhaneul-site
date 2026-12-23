@@ -171,4 +171,34 @@
       <image:title>용유동 정형외과 진료 안내 — 영종도하늘정형외과</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://yjhaneul.com/eulwang-dong.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/area-eulwang-dong.jpg</image:loc>
+      <image:title>을왕동 정형외과 진료 안내 — 영종도하늘정형외과</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/incheon-airport.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/area-incheon-airport.jpg</image:loc>
+      <image:title>인천국제공항 정형외과 진료 안내 — 영종도하늘정형외과</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/jungsan-dong.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/area-jungsan-dong.jpg</image:loc>
+      <image:title>중산동 정형외과 진료 안내 — 영종도하늘정형외과</image:title>
+    </image:image>
+  </url>
 </urlset>
