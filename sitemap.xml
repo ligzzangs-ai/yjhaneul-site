@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -99,6 +99,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-rotator-3-care.png</image:loc>
       <image:title>재활실에서 물리치료사와 부드러운 어깨 운동을 하는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/shoulder-pain.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-pain-1-thumb.png</image:loc>
+      <image:title>어깨통증 — 집에서 한 손으로 어깨를 감싸 쥐며 불편해하는 중년 여성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-pain-2-anatomy.png</image:loc>
+      <image:title>어깨 관절 해부 일러스트 — 회전근개 힘줄, 점액낭, 관절낭 구조</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-shoulder-pain-3-care.png</image:loc>
+      <image:title>집에서 팔의 힘을 빼고 부드럽게 흔드는 어깨 운동을 하는 모습</image:title>
     </image:image>
   </url>
   <url>
