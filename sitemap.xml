@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -117,6 +117,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-shoulder-pain-3-care.png</image:loc>
       <image:title>집에서 팔의 힘을 빼고 부드럽게 흔드는 어깨 운동을 하는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/spinal-stenosis.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-spinal-stenosis-1-thumb.png</image:loc>
+      <image:title>척추협착증 — 산책로에서 다리가 저려 무릎에 손을 짚고 잠시 쉬는 중년 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-spinal-stenosis-2-anatomy.png</image:loc>
+      <image:title>허리 척추 해부 일러스트 — 좁아진 척추관과 눌린 신경</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-spinal-stenosis-3-care.png</image:loc>
+      <image:title>거실 매트 위에 누워 무릎을 굽히고 허리를 편안하게 쉬는 모습</image:title>
     </image:image>
   </url>
   <url>
