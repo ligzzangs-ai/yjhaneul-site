@@ -33,10 +33,11 @@
 
 ## 질환정보센터 페이지
 
-- [영종도하늘정형외과](https://yjhaneul.com/): 질환정보센터 메인. 7개 질환 정보와 진료 분야, 진료시간·오시는 길 안내.
+- [영종도하늘정형외과](https://yjhaneul.com/): 질환정보센터 메인. 8개 질환 정보와 진료 분야, 진료시간·오시는 길 안내.
 - [영종도 허리디스크](https://yjhaneul.com/lumbar-disc.html): 허리 통증과 엉치·다리 저림의 원인, 진료가 필요한 위험 신호, 비수술·수술 치료 비교, 생활 관리와 FAQ.
 - [영종도 목디스크](https://yjhaneul.com/neck-disc.html): 목·어깨 통증과 팔·손 저림의 원인, 정밀 진단, 비수술·수술 치료, 생활 습관 Q&A.
 - [영종도 척추협착증](https://yjhaneul.com/spinal-stenosis.html): 척추관협착증의 원인, 신경인성 간헐적 파행, 허리디스크·혈관성 파행과의 감별, 진단·검사, 비수술·수술 치료, 생활 관리와 FAQ.
+- [영종도 허리통증](https://yjhaneul.com/lower-back-pain.html): 급성·만성 허리통증의 흔한 원인(근육·인대 염좌, 근막통증, 후관절 증후군, 디스크·협착증 감별), 병원에 가야 하는 위험 신호, 엑스레이·MRI 진단, 치료와 생활 관리, FAQ.
 - [영종도 어깨통증](https://yjhaneul.com/shoulder-pain.html): 어깨 통증의 대표 원인 5가지, 부위·양상별 감별, 오십견·회전근개파열과의 차이, 초기 대처, 정형외과 내원 기준과 FAQ.
 - [영종도 오십견](https://yjhaneul.com/frozen-shoulder.html): 오십견(유착성 관절낭염)의 단계별 증상, 회전근개 파열과의 차이, 비수술·수술 치료, FAQ.
 - [영종도 회전근개파열](https://yjhaneul.com/rotator-cuff-tear.html): 팔을 들 때 어깨 통증과 야간통, 오십견과의 차이, 원인과 위험 신호, 비수술·수술 치료, 생활 관리와 FAQ.
