@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-26</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -153,6 +153,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-lower-back-3-care.png</image:loc>
       <image:title>창가 의자에 허리 쿠션을 받치고 편안하게 앉아 있는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/plantar-fasciitis.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-plantar-1-thumb.png</image:loc>
+      <image:title>족저근막염 — 아침에 침대 가장자리에 앉아 발뒤꿈치를 잡고 통증을 참는 중년 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-plantar-2-anatomy.png</image:loc>
+      <image:title>발 옆면 해부 일러스트 — 발뒤꿈치뼈에서 발가락 쪽으로 이어지는 족저근막과 뒤꿈치 부착부의 자극 부위</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-plantar-3-care.png</image:loc>
+      <image:title>거실 의자에 앉아 발바닥 아치에 마사지 볼을 굴리며 발을 관리하는 모습</image:title>
     </image:image>
   </url>
   <url>
