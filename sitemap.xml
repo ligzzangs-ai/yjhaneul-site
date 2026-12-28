@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://yjhaneul.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -171,6 +171,24 @@
     <image:image>
       <image:loc>https://yjhaneul.com/images/blog-plantar-3-care.png</image:loc>
       <image:title>거실 의자에 앉아 발바닥 아치에 마사지 볼을 굴리며 발을 관리하는 모습</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://yjhaneul.com/osteoarthritis.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-osteoarthritis-1-thumb.png</image:loc>
+      <image:title>퇴행성관절염 — 계단에 앉아 무릎을 양손으로 감싸고 통증을 참는 중년 남성</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-osteoarthritis-2-anatomy.png</image:loc>
+      <image:title>무릎 관절 앞면 해부 일러스트 — 대퇴골과 경골 사이 관절 연골이 닳아 붉게 표시된 부위</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-osteoarthritis-3-care.png</image:loc>
+      <image:title>거실 요가 매트에 앉아 한쪽 다리를 들어 올려 허벅지 근육 운동을 하는 모습</image:title>
     </image:image>
   </url>
   <url>
