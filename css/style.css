@@ -364,9 +364,9 @@ ol {
   top: 100%;
   left: 50%;
   transform: translate(-50%, 8px);
-  min-width: 440px;
+  min-width: 540px;
   display: grid;
-  grid-template-columns: repeat(5, auto);
+  grid-template-columns: repeat(6, auto);
   gap: 14px;
   padding: 18px 20px;
   background: #fff;
