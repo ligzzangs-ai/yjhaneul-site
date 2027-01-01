@@ -317,6 +317,25 @@
       <image:title>외출 전 가방과 신분증 파우치, 편한 운동화를 챙기는 현관 풍경</image:title>
     </image:image>
   </url>
+
+  <url>
+    <loc>https://yjhaneul.com/mri-exam.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-mri-exam-1-thumb.png</image:loc>
+      <image:title>MRI 촬영실에서 환자를 안내하는 간호사 — 영종도 MRI 검사 병원 안내</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-mri-exam-2-machine.png</image:loc>
+      <image:title>밝은 촬영실에 놓인 흰색 MRI 기계 수채화 일러스트</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://yjhaneul.com/images/blog-mri-exam-3-prep.png</image:loc>
+      <image:title>검사 전 편한 옷과 금속 소지품을 정리한 바구니 수채화 일러스트</image:title>
+    </image:image>
+  </url>
   <url>
     <loc>https://yjhaneul.com/upper-back-pain.html</loc>
     <lastmod>2027-01-01</lastmod>
